@@ -1,0 +1,80 @@
+{
+  "title": "Spirited Away",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Spirited Away.mp4",
+  "segmentTime": 4,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "Spirited Away.Indonesian.srt",
+      "cues": 1098,
+      "default": true
+    },
+    {
+      "id": "indonesian_forced",
+      "lang": "id",
+      "label": "Indonesia (Forced)",
+      "file": "subs/indonesian_forced.vtt",
+      "sourceFile": "Spirited Away.Indonesian (forced).srt",
+      "cues": 32,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Spirited Away.English.srt",
+      "cues": 1119,
+      "default": false
+    },
+    {
+      "id": "english_forced",
+      "lang": "en",
+      "label": "English (Forced)",
+      "file": "subs/english_forced.vtt",
+      "sourceFile": "Spirited Away.English (forced).srt",
+      "cues": 22,
+      "default": false
+    },
+    {
+      "id": "japanese",
+      "lang": "ja",
+      "label": "Japanese",
+      "file": "subs/japanese.vtt",
+      "sourceFile": "Spirited Away.Japanese.srt",
+      "cues": 1466,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt0245429",
+  "createdAt": "2026-12-19T14:59:59Z",
+  "imdbId": "tt0245429",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    },
+    {
+      "id": "audio_ja",
+      "lang": "ja",
+      "label": "Japanese",
+      "default": false,
+      "uri": "audio_ja/index.m3u8"
+    }
+  ]
+}
